@@ -1,0 +1,4834 @@
+{
+  "schema": 4,
+  "drugs": [
+    {
+      "generic": "Paracetamol",
+      "route": "PO",
+      "basis": "dose",
+      "low": 10,
+      "high": 15,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 3,
+      "unit": "mg",
+      "notes": "10-15 mg/kg/dose every 4-6 h; max 60-75 mg/kg/day (not above 4 g/day). Neonates and low weight: lower dose, longer interval.",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Drops",
+          "mg": 100,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 120,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 160,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ibuprofen",
+      "route": "PO",
+      "basis": "dose",
+      "low": 5,
+      "high": 10,
+      "freq": 3,
+      "max_day": 2400,
+      "max_dose": 800,
+      "duration": 3,
+      "unit": "mg",
+      "notes": "5-10 mg/kg/dose every 6-8 h with food; max 40 mg/kg/day. Age 3 months and above (weight over 5 kg). Avoid if dehydrated.",
+      "flag": "",
+      "stat": false,
+      "default": 10,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Amoxicillin",
+      "route": "PO",
+      "basis": "day",
+      "low": 25,
+      "high": 90,
+      "freq": 3,
+      "max_day": 4000,
+      "max_dose": 2000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "25-50 mg/kg/day divided q8-12h (mild-moderate). High dose 80-90 mg/kg/day divided q12h (otitis media, sinusitis, pneumonia). Max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 45,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Dispersible tablet",
+          "mg": 125,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Dispersible tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Amoxicillin-Clavulanate",
+      "route": "PO",
+      "basis": "day",
+      "low": 25,
+      "high": 90,
+      "freq": 2,
+      "max_day": 4000,
+      "max_dose": 2000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "Dosed by the amoxicillin component, divided q12h. High dose (80-90 mg/kg/day) needs the 7:1 or 14:1 products (200/28.5, 400/57) so clavulanate stays <= 10 mg/kg/day.",
+      "flag": "",
+      "stat": false,
+      "default": 45,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125.0,
+          "ml": 5.0,
+          "label": "156mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200.0,
+          "ml": 5.0,
+          "label": "228mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250.0,
+          "ml": 5.0,
+          "label": "312mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 400.0,
+          "ml": 5.0,
+          "label": "457mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "375mg (amox 250)",
+          "powder": false,
+          "note": "Every tablet holds 125 mg clavulanate whatever the amoxicillin strength: keep clavulanate at or below 10 mg/kg/day."
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "625mg (amox 500)",
+          "powder": false,
+          "note": "Every tablet holds 125 mg clavulanate whatever the amoxicillin strength: keep clavulanate at or below 10 mg/kg/day."
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 875,
+          "ml": 0,
+          "label": "1000mg (amox 875)",
+          "powder": false,
+          "note": "Every tablet holds 125 mg clavulanate whatever the amoxicillin strength: keep clavulanate at or below 10 mg/kg/day."
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Suspension",
+          "mg": 125.0,
+          "ml": 5.0,
+          "label": "156mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Suspension",
+          "mg": 200.0,
+          "ml": 5.0,
+          "label": "228mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Suspension",
+          "mg": 250.0,
+          "ml": 5.0,
+          "label": "312mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Suspension",
+          "mg": 400.0,
+          "ml": 5.0,
+          "label": "457mg/5ml",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "375mg (amox 250)",
+          "powder": false,
+          "note": "",
+          "pack": "tablet"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "625mg (amox 500)",
+          "powder": false,
+          "note": "",
+          "pack": "tablet"
+        },
+        {
+          "brand": "Klamoks",
+          "form": "Tablet",
+          "mg": 875,
+          "ml": 0,
+          "label": "1000mg (amox 875)",
+          "powder": false,
+          "note": "",
+          "pack": "tablet"
+        }
+      ]
+    },
+    {
+      "generic": "Ampicillin-Cloxacillin",
+      "route": "PO",
+      "basis": "dose",
+      "low": 25,
+      "high": 25,
+      "freq": 4,
+      "max_day": 2000,
+      "max_dose": 500,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "25 mg/kg/dose q6h (combined ampicillin + cloxacillin).",
+      "flag": "Fixed-dose combination is not in standard references; dose retained from a local pocket book. Verify.",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "250mg/5ml (amp 125 + clox 125)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Azithromycin",
+      "route": "PO",
+      "basis": "loadmaint",
+      "low": 5,
+      "high": 12,
+      "freq": 1,
+      "max_day": 500,
+      "max_dose": 500,
+      "duration": 4,
+      "unit": "mg",
+      "notes": "5-day course: 10 mg/kg on day 1 (loading), then 5 mg/kg once daily on days 2-5 (set duration 4). For the 3-day course (10 mg/kg once daily x 3 days) or pharyngitis (12 mg/kg once daily x 5 days) choose 'Maintenance only' and set the dose. Max 500 mg/day.",
+      "flag": "",
+      "stat": false,
+      "default": 5,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 500,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Ziromin",
+          "form": "Suspension",
+          "mg": 200.0,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Azithromycin_PO_Ziromin.png"
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "load_low": 10,
+      "load_high": 10,
+      "load_default": 10,
+      "load_max": 500,
+      "maint_basis": "day",
+      "maint_low": 5,
+      "maint_high": 12,
+      "maint_default": 5
+    },
+    {
+      "generic": "Cefalexin",
+      "route": "PO",
+      "basis": "day",
+      "low": 25,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "25-50 mg/kg/day divided q6-8h (q12h for pharyngitis / skin); severe 50-100 mg/kg/day. Max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 50,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefixime",
+      "route": "PO",
+      "basis": "day",
+      "low": 8,
+      "high": 8,
+      "freq": 2,
+      "max_day": 400,
+      "max_dose": 400,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "8 mg/kg/day once daily or divided q12h; max 400 mg/day.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Dispersible tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefuroxime",
+      "route": "PO",
+      "basis": "day",
+      "low": 20,
+      "high": 30,
+      "freq": 2,
+      "max_day": 1000,
+      "max_dose": 500,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "Axetil suspension 20-30 mg/kg/day divided q12h; max 1 g/day. Not interchangeable with tablets.",
+      "flag": "",
+      "stat": false,
+      "default": 30,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 125,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefpodoxime",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 10,
+      "freq": 2,
+      "max_day": 800,
+      "max_dose": 400,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "10 mg/kg/day divided q12h; max 400 mg/dose.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 40,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Chloramphenicol",
+      "route": "PO",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "50-75 mg/kg/day divided q6h (meningitis up to 100 mg/kg/day); max 4 g/day. Monitor blood counts. Avoid in neonates.",
+      "flag": "",
+      "stat": false,
+      "default": 75,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cotrimoxazole",
+      "route": "PO",
+      "basis": "day",
+      "low": 6,
+      "high": 12,
+      "freq": 2,
+      "max_day": 320,
+      "max_dose": 160,
+      "duration": 5,
+      "unit": "mg",
+      "notes": "Dosed by trimethoprim: 6-12 mg/kg/day divided q12h. PJP treatment 15-20 mg/kg/day divided q6-8h (raise the cap in Admin). HIV prophylaxis ~5 mg/kg TMP once daily. Avoid under 6 weeks.",
+      "flag": "",
+      "stat": false,
+      "default": 8,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 40,
+          "ml": 5,
+          "label": "240mg/5ml (TMP 40)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Dispersible tablet",
+          "mg": 20,
+          "ml": 0,
+          "label": "120mg (TMP 20)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 80,
+          "ml": 0,
+          "label": "480mg (TMP 80)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 160,
+          "ml": 0,
+          "label": "960mg (TMP 160)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Erythromycin",
+      "route": "PO",
+      "basis": "day",
+      "low": 30,
+      "high": 50,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "30-50 mg/kg/day divided q6-8h; max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 40,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Metronidazole",
+      "route": "PO",
+      "basis": "day",
+      "low": 30,
+      "high": 50,
+      "freq": 3,
+      "max_day": 4000,
+      "max_dose": 750,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "30-50 mg/kg/day divided q8h. Amoebiasis 35-50 mg/kg/day; giardiasis 15 mg/kg/day x 5 days. Max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 30,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Salbutamol",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.2,
+      "freq": 3,
+      "max_day": 24,
+      "max_dose": 4,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.1-0.2 mg/kg/dose three times daily; 2-6 y max 12 mg/day, 6-12 y max 24 mg/day.",
+      "flag": "",
+      "stat": false,
+      "default": 0.1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 2,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 2,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 4,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Acyclovir",
+      "route": "PO",
+      "basis": "dose",
+      "low": 10,
+      "high": 20,
+      "freq": 4,
+      "max_day": 3200,
+      "max_dose": 800,
+      "duration": 5,
+      "unit": "mg",
+      "notes": "Varicella: 20 mg/kg/dose QID x 5 days (max 800 mg/dose). HSV gingivostomatitis: 10 mg/kg/dose (max 200 mg) five times daily.",
+      "flag": "Suspension strength printed as '200mg/ml' in the EFDA list; 200mg/5ml assumed. Check the bottle.",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 800,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Carbamazepine",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 35,
+      "freq": 3,
+      "max_day": 1200,
+      "max_dose": 600,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Suspension: divide TID-QID. Start low and titrate weekly; max 35 mg/kg/day (adult max 1.2 g/day).",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Sodium Valproate",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 60,
+      "freq": 3,
+      "max_day": 2500,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Start 10-15 mg/kg/day, increase weekly by 5-10 mg/kg/day to 30-60 mg/kg/day. Monitor levels / liver function. Avoid under 2 years if possible.",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "Enteric-coated: do not crush or split. Use the syrup when a fraction of a tablet would be needed."
+        }
+      ]
+    },
+    {
+      "generic": "Phenytoin",
+      "route": "PO",
+      "basis": "loadmaint",
+      "low": 5,
+      "high": 8,
+      "freq": 2,
+      "max_day": 600,
+      "max_dose": 300,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Loading 15-20 mg/kg once (an oral load is usually split into 3 doses 2-4 h apart; adult oral load about 1 g). Start maintenance 12-24 h after the load: 5-8 mg/kg/day divided q12h (infants and young children may need more). Monitor levels. Already on phenytoin: choose 'Maintenance only'.",
+      "flag": "",
+      "stat": false,
+      "default": 5,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 50,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "load_low": 15,
+      "load_high": 20,
+      "load_default": 20,
+      "load_max": 1000,
+      "maint_basis": "day",
+      "maint_low": 5,
+      "maint_high": 8,
+      "maint_default": 5
+    },
+    {
+      "generic": "Piracetam",
+      "route": "PO",
+      "basis": "day",
+      "low": 30,
+      "high": 160,
+      "freq": 3,
+      "max_day": 4800,
+      "max_dose": 1600,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "",
+      "flag": "Not covered by UpToDate / BNFc; dose retained from a local pocket book. Verify.",
+      "stat": false,
+      "default": null,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 200,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ferrous Sulphate",
+      "route": "PO",
+      "basis": "day",
+      "low": 3,
+      "high": 6,
+      "freq": 1,
+      "max_day": 200,
+      "max_dose": 100,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Dose as ELEMENTAL iron: 3-6 mg/kg/day (once daily or divided). Check elemental content on the product label.",
+      "flag": "Elemental iron per 5 mL differs between products (EFDA lists 'WHO recommended dose' only). Edit the strength in Admin to match your product.",
+      "stat": false,
+      "default": 3,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 50,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 65,
+          "ml": 0,
+          "label": "200mg (65mg iron)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Promethazine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.5,
+      "freq": 3,
+      "max_day": 100,
+      "max_dose": 25,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.1-0.5 mg/kg/dose q6-8h as needed. Contraindicated under 2 years.",
+      "flag": "",
+      "stat": false,
+      "default": 0.25,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 5,
+          "ml": 5,
+          "label": "Elixir 5mg/5ml",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 10,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 25,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Morphine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.2,
+      "high": 0.5,
+      "freq": 4,
+      "max_day": 120,
+      "max_dose": 20,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Immediate-release 0.2-0.5 mg/kg/dose q4-6h; opioid-naive, titrate to effect.",
+      "flag": "",
+      "stat": false,
+      "default": 0.3,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 5,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 10,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 10,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "Immediate-release tablet."
+        }
+      ]
+    },
+    {
+      "generic": "Adrenaline (Epinephrine)",
+      "route": "IM/SC",
+      "basis": "dose",
+      "low": 0.01,
+      "high": 0.01,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0.5,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.01 mg/kg of 1 mg/mL (1:1000) IM, max 0.5 mg; repeat every 5-15 min if needed (anaphylaxis).",
+      "flag": "",
+      "stat": true,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Aminophylline",
+      "route": "IV",
+      "basis": "dose",
+      "low": 5,
+      "high": 6,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Loading dose 5-6 mg/kg IV over 20-30 min (omit if on theophylline). Maintenance is by infusion.",
+      "flag": "",
+      "stat": true,
+      "default": 6,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 250,
+          "ml": 10,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ampicillin-Cloxacillin",
+      "route": "IV/IM",
+      "basis": "dose",
+      "low": 25,
+      "high": 25,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "25 mg/kg/dose q6h (combined ampicillin + cloxacillin).",
+      "flag": "Fixed-dose combination is not in standard references; dose retained from a local pocket book. 100 mg/mL (combined) reconstitution assumed.",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5,
+          "label": "500mg vial (amp 250 + clox 250)",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10,
+          "label": "1000mg vial (amp 500 + clox 500)",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Gentamicin",
+      "route": "IM/IV",
+      "basis": "dose",
+      "low": 2,
+      "high": 2.5,
+      "freq": 3,
+      "max_day": 480,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Conventional 2-2.5 mg/kg/dose q8h, or once daily 5-7.5 mg/kg/day (set doses per day to 1 and dose to 5-7.5). Neonatal / renal dosing differs; monitor levels.",
+      "flag": "",
+      "stat": false,
+      "default": 2.5,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 10,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 40,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ceftriaxone",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 1,
+      "max_day": 4000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50-75 mg/kg/day once daily or divided q12h (max 2 g/day); meningitis 100 mg/kg/day divided q12h (max 4 g/day). Avoid in neonates with jaundice / calcium infusions.",
+      "flag": "Reconstitution assumed 100 mg/mL (IM often uses less diluent).",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 2000,
+          "ml": 20.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Cefotaxime",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 100,
+      "high": 200,
+      "freq": 3,
+      "max_day": 12000,
+      "max_dose": 3000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "100-200 mg/kg/day divided q6-8h; meningitis 225-300 mg/kg/day. Max 12 g/day.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 150,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 2000,
+          "ml": 20.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Ceftazidime",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 100,
+      "high": 150,
+      "freq": 3,
+      "max_day": 6000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "100-150 mg/kg/day divided q8h; max 6 g/day.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 150,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 2000,
+          "ml": 20.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Cefuroxime",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 3,
+      "max_day": 6000,
+      "max_dose": 1500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50-100 mg/kg/day divided q6-8h; bone/joint infection 150 mg/kg/day.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 75,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 750,
+          "ml": 7.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1500,
+          "ml": 15.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Cloxacillin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 50,
+      "high": 200,
+      "freq": 4,
+      "max_day": 8000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50-100 mg/kg/day divided q6h; severe infections up to 200 mg/kg/day.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 100,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Chloramphenicol",
+      "route": "IV",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50-75 mg/kg/day divided q6h (meningitis up to 100 mg/kg/day); max 4 g/day. Avoid in neonates.",
+      "flag": "Reconstitution assumed 100 mg/mL (1 g / 10 mL).",
+      "stat": false,
+      "default": 75,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Meropenem",
+      "route": "IV",
+      "basis": "dose",
+      "low": 10,
+      "high": 40,
+      "freq": 3,
+      "max_day": 6000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "10-20 mg/kg/dose q8h (usual max 1 g/dose); meningitis 40 mg/kg/dose (max 2 g/dose).",
+      "flag": "Reconstitution assumed 50 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 10,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 20,
+          "label": "",
+          "powder": true
+        }
+      ],
+      "max_conc": 20
+    },
+    {
+      "generic": "Vancomycin",
+      "route": "IV",
+      "basis": "dose",
+      "low": 10,
+      "high": 15,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "10-15 mg/kg/dose q6h (40-60 mg/kg/day); adjust by AUC / trough. Dilute further and infuse over 60 min or more.",
+      "flag": "Reconstitution assumed 50 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 10,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 20,
+          "label": "",
+          "powder": true
+        }
+      ],
+      "max_conc": 5
+    },
+    {
+      "generic": "Benzylpenicillin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 100000,
+      "high": 400000,
+      "freq": 4,
+      "max_day": 24000000,
+      "max_dose": 4000000,
+      "duration": 0,
+      "unit": "IU",
+      "notes": "Mild-moderate 100,000-150,000 IU/kg/day; severe 200,000-300,000 IU/kg/day (meningitis up to 400,000), divided q4-6h. Max 24 million IU/day.",
+      "flag": "Reconstitution assumed 1,000,000 IU / 5 mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 150000,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000000,
+          "ml": 5,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Metronidazole",
+      "route": "IV",
+      "basis": "dose",
+      "low": 7.5,
+      "high": 10,
+      "freq": 3,
+      "max_day": 4000,
+      "max_dose": 500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "7.5 mg/kg/dose q6-8h; max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 7.5,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 500,
+          "ml": 100,
+          "label": "5mg/ml (500mg/100ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Quinine",
+      "route": "IV",
+      "basis": "loadmaint",
+      "low": 10,
+      "high": 10,
+      "freq": 3,
+      "max_day": 2100,
+      "max_dose": 700,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Severe malaria when artesunate or artemether is not available (WHO): loading dose 20 mg salt/kg IV over 4 h, then 10 mg salt/kg every 8 h (each over 4 h) until oral treatment is tolerated; omit the loading dose if quinine or mefloquine was already given. Dilute in about 10 mL/kg of 5% dextrose or isotonic saline; do not exceed 5 mg salt/kg per hour. Monitor blood glucose and ECG; hypoglycaemia is common. Typical caps: loading 1.4 g, maintenance 700 mg.",
+      "flag": "Quinine dihydrochloride 300 mg/mL assumed. Check the ampoule strength on the label.",
+      "stat": false,
+      "default": 10,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 300,
+          "ml": 1,
+          "label": "300 mg/mL (quinine dihydrochloride)",
+          "powder": false
+        }
+      ],
+      "load_low": 20,
+      "load_high": 20,
+      "load_default": 20,
+      "load_max": 1400,
+      "maint_basis": "dose",
+      "maint_low": 10,
+      "maint_high": 10,
+      "maint_default": 10
+    },
+    {
+      "generic": "Artemether",
+      "route": "IM",
+      "basis": "loadmaint",
+      "low": 1.6,
+      "high": 1.6,
+      "freq": 1,
+      "max_day": 160,
+      "max_dose": 160,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "WHO: 3.2 mg/kg IM on admission (loading), then 1.6 mg/kg IM once daily until oral therapy is tolerated. Give into the anterior thigh. Use only when IV artesunate is not available.",
+      "flag": "1 mL per ampoule assumed.",
+      "stat": false,
+      "default": 1.6,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 20,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 40,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 80,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "load_low": 3.2,
+      "load_high": 3.2,
+      "load_default": 3.2,
+      "load_max": 160,
+      "maint_basis": "dose",
+      "maint_low": 1.6,
+      "maint_high": 1.6,
+      "maint_default": 1.6
+    },
+    {
+      "generic": "Diazepam",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.2,
+      "high": 0.5,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Status epilepticus 0.2-0.5 mg/kg IV slowly; max 5 mg if under 5 years, 10 mg if 5 years or older; may repeat once. Rectal dosing is age-based.",
+      "flag": "",
+      "stat": true,
+      "default": 0.3,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 5,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 10,
+          "ml": 2,
+          "label": "10mg/2ml",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Diclofenac",
+      "route": "IM",
+      "basis": "day",
+      "low": 1,
+      "high": 3,
+      "freq": 3,
+      "max_day": 150,
+      "max_dose": 75,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "",
+      "flag": "IM use in children is not routinely recommended; references give 1-3 mg/kg/day divided q8-12h (oral / rectal). Verify.",
+      "stat": false,
+      "default": null,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 75,
+          "ml": 3,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Frusemide (Furosemide)",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.5,
+      "high": 2,
+      "freq": 2,
+      "max_day": 240,
+      "max_dose": 80,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.5-2 mg/kg/dose q6-12h; max 6 mg/kg/day.",
+      "flag": "",
+      "stat": false,
+      "default": 1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 10,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Calcium Gluconate 10%",
+      "route": "IV",
+      "basis": "dose",
+      "low": 100,
+      "high": 200,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Symptomatic hypocalcemia / tetany 100-200 mg/kg/dose (1-2 mL/kg of 10%) slow IV over 5-10 min; cardiac arrest / hyperkalemia 60-100 mg/kg. Give with ECG monitoring.",
+      "flag": "",
+      "stat": true,
+      "default": 100,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1000,
+          "ml": 10,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Morphine",
+      "route": "IM",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.2,
+      "freq": 6,
+      "max_day": 60,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.1-0.2 mg/kg/dose every 3-4 h as needed; titrate.",
+      "flag": "",
+      "stat": false,
+      "default": 0.1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 10,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Morphine",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.05,
+      "high": 0.1,
+      "freq": 6,
+      "max_day": 60,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.05-0.1 mg/kg/dose every 2-4 h as needed; titrate slowly.",
+      "flag": "",
+      "stat": false,
+      "default": 0.05,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 10,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Pethidine",
+      "route": "IM/IV",
+      "basis": "dose",
+      "low": 1,
+      "high": 2,
+      "freq": 4,
+      "max_day": 600,
+      "max_dose": 100,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "1-2 mg/kg/dose q4-6h as needed. Many guidelines prefer morphine (neurotoxic metabolite).",
+      "flag": "",
+      "stat": false,
+      "default": 1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 50,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 25,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Salbutamol",
+      "route": "Inhaled",
+      "basis": "fixed",
+      "low": 2,
+      "high": 10,
+      "freq": 3,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "puff",
+      "notes": "Fixed number of puffs per dose (not weight-based), given through a spacer. Example schedule: 6 puffs every 20 minutes x 3 doses.",
+      "flag": "Puff count and repeat schedule are an example - set them to your local asthma guideline in Admin.",
+      "stat": false,
+      "default": 6,
+      "freq_text": "q20min x3",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Inhaler (MDI)",
+          "mg": 100.0,
+          "ml": 0.0,
+          "label": "puff",
+          "powder": false,
+          "note": "",
+          "pack": "inhaler"
+        }
+      ]
+    },
+    {
+      "generic": "ORS (Oral Rehydration Salts)",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 100,
+      "high": 250,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "ml",
+      "notes": "WHO Treatment Plan A (no dehydration): give after each loose stool until the diarrhoea stops. Under 2 years 50-100 ml; 2-10 years 100-200 ml; over 10 years 200-250 ml or more (the band shows the upper end - change it if you want less). Small frequent sips, a teaspoon every 1-2 min under 2 years; if the child vomits wait 10 min, then continue slowly. Some or severe dehydration needs Plan B (75 ml/kg over 4 h) or Plan C - not calculated here. Give zinc as well.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "per loss",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Sachet",
+          "mg": 20500,
+          "ml": 1000,
+          "label": "1 sachet in 1 L",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 24,
+          "dose": 100
+        },
+        {
+          "lo": 24,
+          "hi": 120,
+          "dose": 200
+        },
+        {
+          "lo": 120,
+          "hi": null,
+          "dose": 250
+        }
+      ]
+    },
+    {
+      "generic": "Zinc Sulphate",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 10,
+      "high": 20,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 10,
+      "unit": "mg",
+      "notes": "WHO / UNICEF with ORS for acute diarrhoea in children under 5 years: 10 mg (1/2 of a 20 mg dispersible tablet) once daily under 6 months; 20 mg (1 tablet) once daily from 6 months, for 10-14 days. Dissolve in 5 ml of clean water or breast milk. Repeat the dose if the child vomits within 10 minutes.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Dispersible tablet",
+          "mg": 20,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 6,
+          "dose": 10
+        },
+        {
+          "lo": 6,
+          "hi": null,
+          "dose": 20
+        }
+      ]
+    },
+    {
+      "generic": "Vitamin A (Retinol)",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 50000,
+      "high": 200000,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 2,
+      "unit": "IU",
+      "notes": "Measles (WHO): once daily on 2 consecutive days - under 6 months 50,000 IU; 6-11 months 100,000 IU; 12 months and above 200,000 IU. With eye signs of vitamin A deficiency give a third dose 2-4 weeks later. Routine prophylaxis is a single dose every 4-6 months.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 200000,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 100000,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 50000,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 6,
+          "dose": 50000
+        },
+        {
+          "lo": 6,
+          "hi": 12,
+          "dose": 100000
+        },
+        {
+          "lo": 12,
+          "hi": null,
+          "dose": 200000
+        }
+      ]
+    },
+    {
+      "generic": "Ampicillin",
+      "route": "PO",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "50-100 mg/kg/day divided q6h, on an empty stomach. Oral absorption is poor; amoxicillin is usually preferred.",
+      "flag": "",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Drops",
+          "mg": 100,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cloxacillin",
+      "route": "PO",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "50-100 mg/kg/day divided q6h, on an empty stomach (1 h before or 2 h after food). Staphylococcal skin / bone infections.",
+      "flag": "",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Flucloxacillin",
+      "route": "PO",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "12.5-25 mg/kg/dose q6h (50-100 mg/kg/day), on an empty stomach. Higher dose for bone / joint infection.",
+      "flag": "",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Penicillin V (Phenoxymethylpenicillin)",
+      "route": "PO",
+      "basis": "day",
+      "low": 25,
+      "high": 50,
+      "freq": 4,
+      "max_day": 2000,
+      "max_dose": 500,
+      "duration": 10,
+      "unit": "mg",
+      "notes": "25-50 mg/kg/day divided q6-12h. Streptococcal pharyngitis: 10 days. Rheumatic fever prophylaxis: usually 250 mg BID (fixed).",
+      "flag": "",
+      "stat": false,
+      "default": 40,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Clarithromycin",
+      "route": "PO",
+      "basis": "day",
+      "low": 15,
+      "high": 15,
+      "freq": 2,
+      "max_day": 1000,
+      "max_dose": 500,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "7.5 mg/kg/dose q12h; max 500 mg/dose. Many drug interactions.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cephalexin (Cefalexin)",
+      "route": "PO",
+      "basis": "day",
+      "low": 25,
+      "high": 100,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "25-50 mg/kg/day divided q6-8h (q12h for pharyngitis / skin); severe 50-100 mg/kg/day. Max 4 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefadroxil",
+      "route": "PO",
+      "basis": "day",
+      "low": 30,
+      "high": 50,
+      "freq": 2,
+      "max_day": 2000,
+      "max_dose": 1000,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "30 mg/kg/day divided q12h (up to 50 mg/kg/day); max 2 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 30,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefaclor",
+      "route": "PO",
+      "basis": "day",
+      "low": 20,
+      "high": 40,
+      "freq": 3,
+      "max_day": 1500,
+      "max_dose": 500,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "20-40 mg/kg/day divided q8h; max 1 g/day in children. Serum-sickness-like reactions reported.",
+      "flag": "",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cefprozil",
+      "route": "PO",
+      "basis": "day",
+      "low": 15,
+      "high": 30,
+      "freq": 2,
+      "max_day": 1000,
+      "max_dose": 500,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "2-12 y: 7.5 mg/kg/dose q12h (15 mg/kg/day); otitis media 15 mg/kg/dose q12h. Pharyngitis 15 mg/kg/day divided. Max 1 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Doxycycline",
+      "route": "PO",
+      "basis": "day",
+      "low": 2.2,
+      "high": 4.4,
+      "freq": 2,
+      "max_day": 200,
+      "max_dose": 200,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "Age 8 years and above: 4.4 mg/kg on day 1 then 2.2 mg/kg/day (1-2 doses); max 200 mg/day. Avoid under 8 years (tooth staining) except cholera / malaria / anthrax / rickettsia.",
+      "flag": "",
+      "stat": false,
+      "default": 4.4,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 25,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 50,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Nitrofurantoin",
+      "route": "PO",
+      "basis": "day",
+      "low": 1,
+      "high": 3,
+      "freq": 4,
+      "max_day": 400,
+      "max_dose": 100,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "UTI treatment 3 mg/kg/day divided q6h. Prophylaxis 1 mg/kg once at night (set doses per day to Once daily). Avoid under 3 months; not for pyelonephritis.",
+      "flag": "",
+      "stat": false,
+      "default": 3,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 25,
+          "ml": 5,
+          "label": "0.5% (25mg/5ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Clindamycin",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 40,
+      "freq": 3,
+      "max_day": 1800,
+      "max_dose": 450,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "10-25 mg/kg/day divided q6-8h; severe infection up to 40 mg/kg/day. Take with a full glass of water. Watch for C. difficile diarrhoea.",
+      "flag": "Oral solution strength printed as '15mg/ml; 75mg/ml' in the EFDA list; 75mg/5ml (15mg/ml) assumed. Check the bottle.",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 75,
+          "ml": 5,
+          "label": "75mg/5ml (15mg/ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Fluconazole",
+      "route": "PO",
+      "basis": "dose",
+      "low": 3,
+      "high": 12,
+      "freq": 1,
+      "max_day": 400,
+      "max_dose": 400,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "Oropharyngeal / oesophageal candidiasis 6 mg/kg day 1 then 3 mg/kg once daily. Systemic / cryptococcal 6-12 mg/kg/day (raise the cap in Admin). Neonates: dose interval differs.",
+      "flag": "",
+      "stat": false,
+      "default": 3,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 50,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Griseofulvin",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 25,
+      "freq": 1,
+      "max_day": 1000,
+      "max_dose": 1000,
+      "duration": 42,
+      "unit": "mg",
+      "notes": "Tinea capitis: 20 mg/kg/day (microsize) once daily with fatty food, 6-8 weeks (BNFc 10 mg/kg/day). Max 1 g/day.",
+      "flag": "",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Nitazoxanide",
+      "route": "PO",
+      "basis": "dose",
+      "low": 7.5,
+      "high": 7.5,
+      "freq": 2,
+      "max_day": 1000,
+      "max_dose": 500,
+      "duration": 3,
+      "unit": "mg",
+      "notes": "7.5 mg/kg/dose q12h x 3 days with food (1-3 y 100 mg, 4-11 y 200 mg, 12 y+ 500 mg per dose). Giardiasis, cryptosporidiosis, amoebiasis.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "100mg/5ml (powder)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Tinidazole",
+      "route": "PO",
+      "basis": "dose",
+      "low": 50,
+      "high": 50,
+      "freq": 1,
+      "max_day": 2000,
+      "max_dose": 2000,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "Giardiasis: 50 mg/kg single dose (max 2 g). Amoebiasis: 50 mg/kg once daily x 3 days (invasive: 5 days). Age 3 years and above; give with food; tablets may be crushed.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 250,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Praziquantel",
+      "route": "PO",
+      "basis": "dose",
+      "low": 20,
+      "high": 60,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 3000,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "Schistosomiasis (S. mansoni / haematobium): 40 mg/kg single dose (or 20 mg/kg x 2). S. japonicum: 60 mg/kg in 3 doses. Age 4 years and above. Give with food.",
+      "flag": "",
+      "stat": false,
+      "default": 40,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 600,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ivermectin",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.15,
+      "high": 0.2,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 24,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "150-200 mcg/kg single dose (onchocerciasis, scabies, strongyloidiasis 200 mcg/kg x 1-2 days). Weight 15 kg and above. Repeat scabies dose after 7-14 days.",
+      "flag": "",
+      "stat": false,
+      "default": 0.2,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 3,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 6,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Pyrantel Pamoate",
+      "route": "PO",
+      "basis": "dose",
+      "low": 11,
+      "high": 11,
+      "freq": 1,
+      "max_day": 1000,
+      "max_dose": 1000,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "11 mg/kg single dose (max 1 g): roundworm, pinworm (repeat after 2 weeks), hookworm (x 3 days). Age 6 months and above.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "250mg/5ml (as base)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Chloroquine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 5,
+      "high": 10,
+      "freq": 1,
+      "max_day": 600,
+      "max_dose": 600,
+      "duration": 3,
+      "unit": "mg",
+      "notes": "P. vivax: 10 mg base/kg on days 1 and 2, then 5 mg base/kg on day 3 (change the dose box on day 3). Total 25 mg base/kg. Followed by primaquine for radical cure.",
+      "flag": "Dosed as chloroquine BASE. Verify against the current Ethiopian malaria treatment guideline.",
+      "stat": false,
+      "default": 10,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 50,
+          "ml": 5,
+          "label": "50mg base/5ml (80mg salt)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 150,
+          "ml": 0,
+          "label": "150mg base (250mg salt)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Primaquine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.25,
+      "high": 0.5,
+      "freq": 1,
+      "max_day": 30,
+      "max_dose": 30,
+      "duration": 14,
+      "unit": "mg",
+      "notes": "P. vivax radical cure 0.25 mg base/kg once daily x 14 days; P. falciparum gametocidal single dose 0.25 mg/kg. Not under 6 months. Take with food.",
+      "flag": "Hemolysis risk in G6PD deficiency - test / counsel first. Verify against the current Ethiopian malaria guideline.",
+      "stat": false,
+      "default": 0.25,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 7.5,
+          "ml": 0,
+          "label": "7.5mg base",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 15,
+          "ml": 0,
+          "label": "15mg base",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Prednisolone",
+      "route": "PO",
+      "basis": "day",
+      "low": 0.5,
+      "high": 2,
+      "freq": 1,
+      "max_day": 60,
+      "max_dose": 60,
+      "duration": 3,
+      "unit": "mg",
+      "notes": "Asthma exacerbation 1-2 mg/kg once daily x 3-5 days (max 40 mg). Nephrotic syndrome 2 mg/kg/day (max 60 mg) - other courses use mg/m2. Give in the morning with food.",
+      "flag": "",
+      "stat": false,
+      "default": 1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 5,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 10,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 15,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 5,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Dexamethasone",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.15,
+      "high": 0.6,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 10,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "Croup: 0.15-0.6 mg/kg single dose (max 10 mg). Asthma 0.6 mg/kg single dose (max 16 mg). Meningitis (IV) 0.15 mg/kg q6h x 2-4 days.",
+      "flag": "",
+      "stat": false,
+      "default": 0.15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 0.5,
+          "ml": 5,
+          "label": "0.5mg/5ml",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 0.5,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cetirizine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.2,
+      "high": 0.25,
+      "freq": 2,
+      "max_day": 10,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "About 0.2-0.25 mg/kg/dose twice daily (2-5 y 2.5 mg q12h; 6-11 y 5 mg q12h or 10 mg once daily; 12 y+ 10 mg daily). Age 2 years and above (6 months+ 2.5 mg once daily).",
+      "flag": "",
+      "stat": false,
+      "default": 0.2,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 5,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 5,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cyproheptadine",
+      "route": "PO",
+      "basis": "day",
+      "low": 0.25,
+      "high": 0.25,
+      "freq": 3,
+      "max_day": 32,
+      "max_dose": 8,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.25 mg/kg/day divided q8h; max 12 mg/day (2-6 y), 16 mg/day (7-14 y). Not under 2 years.",
+      "flag": "",
+      "stat": false,
+      "default": 0.25,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 2,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ondansetron",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.2,
+      "freq": 3,
+      "max_day": 24,
+      "max_dose": 8,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "0.15 mg/kg/dose (max 8 mg); gastroenteritis usually one dose, may repeat q8h. Weight bands: 8-15 kg 2 mg, 15-30 kg 4 mg, over 30 kg 8 mg. Age 6 months and above.",
+      "flag": "",
+      "stat": false,
+      "default": 0.15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 4,
+          "ml": 5,
+          "label": "4mg base/5ml",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 4,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Oberem",
+          "form": "Syrup",
+          "mg": 2.0,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "generic": "Metoclopramide",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.15,
+      "freq": 3,
+      "max_day": 30,
+      "max_dose": 10,
+      "duration": 5,
+      "unit": "mg",
+      "notes": "Not for routine use in children (acute dystonic reactions). If used: 0.1-0.15 mg/kg/dose up to q8h, max 0.5 mg/kg/day, max 5 days. Avoid under 1 year.",
+      "flag": "Restricted pediatric use (EMA / MHRA). Verify indication and dose.",
+      "stat": false,
+      "default": 0.1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 5,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Frusemide (Furosemide)",
+      "route": "PO",
+      "basis": "dose",
+      "low": 1,
+      "high": 2,
+      "freq": 2,
+      "max_day": 240,
+      "max_dose": 80,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "1-2 mg/kg/dose once to twice daily (q6-12h); max 6 mg/kg/day. Monitor K+ and fluid balance.",
+      "flag": "",
+      "stat": false,
+      "default": 1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 20,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 40,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 20,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 40,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Digoxin",
+      "route": "PO",
+      "basis": "day",
+      "low": 5,
+      "high": 10,
+      "freq": 2,
+      "max_day": 250,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "mcg",
+      "notes": "Maintenance (after digitalisation): 5-10 mcg/kg/day divided q12h (higher in infants, 3-5 mcg/kg/day over 10 years). Check heart rate before each dose.",
+      "flag": "Narrow therapeutic index; neonatal / renal dosing differs. Digitalising doses are NOT calculated here. Verify with cardiology.",
+      "stat": false,
+      "default": 8,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Elixir",
+          "mg": 50,
+          "ml": 1,
+          "label": "50mcg/ml",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Phenobarbitone (Phenobarbital)",
+      "route": "PO",
+      "basis": "day",
+      "low": 3,
+      "high": 8,
+      "freq": 1,
+      "max_day": 300,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Maintenance 3-5 mg/kg/day once daily (up to 8 mg/kg/day in young children, divided q12h). Neonates 3-4 mg/kg/day.",
+      "flag": "",
+      "stat": false,
+      "default": 5,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 20,
+          "ml": 5,
+          "label": "Elixir 20mg/5ml",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 15,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 30,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 60,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ethosuximide",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 30,
+      "freq": 2,
+      "max_day": 1500,
+      "max_dose": 750,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Absence seizures: start 10 mg/kg/day, usual 20 mg/kg/day (max 1.5 g/day), divided q12h.",
+      "flag": "",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "ORS (Oral Rehydration Salt)",
+      "route": "PO",
+      "basis": "dose",
+      "low": 10,
+      "high": 75,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "ml",
+      "notes": "Plan B (some dehydration): 75 ml/kg over 4 hours. Plan A (no dehydration): 10 ml/kg after each loose stool. Reassess after 4 h. Continue breastfeeding. Severe dehydration needs IV fluids.",
+      "flag": "",
+      "stat": true,
+      "default": 75,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 1,
+          "ml": 1,
+          "label": "ready-made ORS",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Atropine",
+      "route": "IV/IM",
+      "basis": "dose",
+      "low": 0.02,
+      "high": 0.05,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 1,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Bradycardia 0.02 mg/kg (min 0.1 mg; max 0.5 mg child, 1 mg adolescent). Organophosphate poisoning 0.02-0.05 mg/kg repeated q10-20 min until secretions dry.",
+      "flag": "",
+      "stat": true,
+      "default": 0.02,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 0.1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Naloxone",
+      "route": "IV/IM/SC",
+      "basis": "dose",
+      "low": 0.001,
+      "high": 0.1,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 2,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Opioid overdose 0.1 mg/kg (max 2 mg), repeat q2-3 min. Post-operative respiratory depression: 0.001-0.004 mg/kg (1-4 mcg/kg), titrate.",
+      "flag": "",
+      "stat": true,
+      "default": 0.1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 0.4,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 0.02,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ampicillin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 100,
+      "high": 400,
+      "freq": 4,
+      "max_day": 12000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "100-200 mg/kg/day divided q6h; meningitis 300-400 mg/kg/day divided q4-6h. Max 12 g/day.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 200,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Amoxicillin",
+      "route": "IV",
+      "basis": "day",
+      "low": 50,
+      "high": 100,
+      "freq": 3,
+      "max_day": 3000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "20-30 mg/kg/dose q8h (60-90 mg/kg/day); max 1 g/dose.",
+      "flag": "Reconstitution assumed 50 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 60,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Amoxicillin-Clavulanate",
+      "route": "IV",
+      "basis": "day",
+      "low": 50,
+      "high": 75,
+      "freq": 3,
+      "max_day": 3000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Dosed by the amoxicillin component (5:1 product): 25 mg/kg amoxicillin q8h. Max 1.2 g co-amoxiclav per dose.",
+      "flag": "Reconstitution assumed 1.2 g in 20 mL / 600 mg in 10 mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 75,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 10,
+          "label": "600mg vial (amox 500)",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 20,
+          "label": "1200mg vial (amox 1000)",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Flucloxacillin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 50,
+      "high": 200,
+      "freq": 4,
+      "max_day": 8000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50-100 mg/kg/day divided q6h (up to 200 mg/kg/day for severe infection, max 12 g/day).",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 100,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Cefazolin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 25,
+      "high": 100,
+      "freq": 3,
+      "max_day": 6000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "25-50 mg/kg/day divided q8h; severe 100 mg/kg/day. Surgical prophylaxis: 30 mg/kg single dose (max 2 g) within 60 min before incision.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 50,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 2.5,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 2000,
+          "ml": 20.0,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Cefepime",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 100,
+      "high": 150,
+      "freq": 2,
+      "max_day": 6000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "50 mg/kg/dose q12h (100 mg/kg/day); febrile neutropenia / severe infection 50 mg/kg q8h (150 mg/kg/day). Max 2 g/dose.",
+      "flag": "Reconstitution assumed 100 mg/mL. Check the diluent volume on the label.",
+      "stat": false,
+      "default": 100,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 2000,
+          "ml": 20.0,
+          "label": "",
+          "powder": true
+        }
+      ],
+      "max_conc": 40
+    },
+    {
+      "generic": "Clindamycin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 20,
+      "high": 40,
+      "freq": 3,
+      "max_day": 2700,
+      "max_dose": 900,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "20-40 mg/kg/day divided q6-8h; max 900 mg/dose. Dilute and infuse over at least 20-30 min; IM max 600 mg per site.",
+      "flag": "",
+      "stat": false,
+      "default": 30,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 150,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ciprofloxacin",
+      "route": "PO",
+      "basis": "day",
+      "low": 20,
+      "high": 40,
+      "freq": 2,
+      "max_day": 1500,
+      "max_dose": 750,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "20-30 mg/kg/day divided q12h (max 1.5 g/day); cholera / shigellosis 15 mg/kg/dose. Reserved use in children (WATCH antibiotic): UTI, typhoid, shigellosis, cholera, cystic fibrosis.",
+      "flag": "",
+      "stat": false,
+      "default": 30,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 250,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 500,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ciprofloxacin",
+      "route": "IV",
+      "basis": "day",
+      "low": 20,
+      "high": 30,
+      "freq": 2,
+      "max_day": 1200,
+      "max_dose": 400,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "20-30 mg/kg/day divided q12h; max 400 mg/dose. Infuse over 60 min. Switch to oral when possible.",
+      "flag": "",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 200,
+          "ml": 100,
+          "label": "2mg/ml (200mg/100ml)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 400,
+          "ml": 200,
+          "label": "2mg/ml (400mg/200ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Cotrimoxazole",
+      "route": "IV",
+      "basis": "day",
+      "low": 6,
+      "high": 20,
+      "freq": 2,
+      "max_day": 960,
+      "max_dose": 480,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Dosed by trimethoprim: 6-12 mg/kg/day divided q12h. PJP treatment 15-20 mg/kg/day divided q6-8h (set doses per day; raise the cap in Admin). Must be diluted (1 ampoule in 125 mL for infusion).",
+      "flag": "",
+      "stat": false,
+      "default": 8,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 80,
+          "ml": 5,
+          "label": "480mg/5ml (TMP 80)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Acyclovir",
+      "route": "IV",
+      "basis": "dose",
+      "low": 10,
+      "high": 20,
+      "freq": 3,
+      "max_day": 2400,
+      "max_dose": 800,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "10 mg/kg/dose q8h (HSV / varicella in immunocompromised); HSV encephalitis 20 mg/kg/dose q8h (3 months-12 y). Infuse over 60 min. Maintain hydration.",
+      "flag": "Reconstitution assumed 25 mg/mL (250 mg / 10 mL), then dilute to 7 mg/mL or less before infusion.",
+      "stat": false,
+      "default": 10,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 250,
+          "ml": 10,
+          "label": "",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 20,
+          "label": "",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Fluconazole",
+      "route": "IV",
+      "basis": "dose",
+      "low": 3,
+      "high": 12,
+      "freq": 1,
+      "max_day": 400,
+      "max_dose": 400,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Candidiasis 6-12 mg/kg once daily (loading 12 mg/kg day 1 in invasive disease). Infuse at max 5-10 ml/min (about 200 mg/h).",
+      "flag": "",
+      "stat": false,
+      "default": 6,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 200,
+          "ml": 100,
+          "label": "2mg/ml (200mg/100ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Dexamethasone",
+      "route": "IV/IM",
+      "basis": "dose",
+      "low": 0.15,
+      "high": 0.6,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Croup 0.15-0.6 mg/kg single dose; meningitis 0.15 mg/kg q6h x 2-4 days (give before / with first antibiotic dose); airway oedema 0.25-0.5 mg/kg.",
+      "flag": "",
+      "stat": true,
+      "default": 0.15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 4,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 8,
+          "ml": 2,
+          "label": "8mg/2ml",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Hydrocortisone",
+      "route": "IV",
+      "basis": "dose",
+      "low": 2,
+      "high": 4,
+      "freq": 4,
+      "max_day": 800,
+      "max_dose": 200,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Severe asthma / anaphylaxis: 4 mg/kg q6h (max 100 mg). Adrenal crisis: stress-dose by body surface (50-100 mg/m2) then 50-100 mg/m2/day divided q6h.",
+      "flag": "Reconstitution assumed 100 mg / 2 mL. Adrenal crisis is normally dosed per m2 - verify.",
+      "stat": false,
+      "default": 4,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 100,
+          "ml": 2,
+          "label": "100mg vial (50mg/ml)",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Midazolam",
+      "route": "IM/IV",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.2,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 10,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Seizures: IV 0.1-0.15 mg/kg, IM 0.2 mg/kg (max 10 mg); buccal 0.3 mg/kg. Monitor breathing; have bag-mask ready.",
+      "flag": "Verify route-specific dose (IV vs IM vs buccal) against your local guideline.",
+      "stat": true,
+      "default": 0.15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 5,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Lorazepam",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.05,
+      "high": 0.1,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 4,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Status epilepticus 0.1 mg/kg IV slowly (max 4 mg); may repeat once after 10 min. 4 mg/mL strength should be diluted. Monitor breathing.",
+      "flag": "",
+      "stat": true,
+      "default": 0.1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 4,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Phenobarbitone (Phenobarbital)",
+      "route": "IV/IM",
+      "basis": "dose",
+      "low": 15,
+      "high": 20,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Loading dose 15-20 mg/kg (status epilepticus / neonatal seizures); infuse over 20-30 min (max 1 mg/kg/min). Watch for respiratory depression and hypotension.",
+      "flag": "Ampoule strength 50 mg/mL taken from the EFDA list (200 mg/mL also exists). Check the label.",
+      "stat": true,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 50,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Phenytoin",
+      "route": "IV",
+      "basis": "dose",
+      "low": 15,
+      "high": 20,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 1500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Loading dose 15-20 mg/kg IV, rate no more than 1 mg/kg/min (max 50 mg/min), with ECG monitoring. Do NOT give IM. Flush with saline.",
+      "flag": "",
+      "stat": true,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 50,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Magnesium Sulphate",
+      "route": "IV",
+      "basis": "dose",
+      "low": 25,
+      "high": 50,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Severe acute asthma 40 mg/kg IV over 20 min (max 2 g). Hypomagnesaemia 25-50 mg/kg. Dilute 50% solution to 20% or less before IV use. Monitor reflexes, BP, breathing.",
+      "flag": "",
+      "stat": true,
+      "default": 40,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 500,
+          "ml": 1,
+          "label": "50% (500mg/ml)",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 200,
+          "ml": 1,
+          "label": "20% (200mg/ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Mannitol",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.25,
+      "high": 1,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 100,
+      "duration": 0,
+      "unit": "g",
+      "notes": "Raised intracranial pressure: 0.25-1 g/kg IV over 20-30 min; may repeat q4-6h. Monitor serum osmolality / urine output.",
+      "flag": "",
+      "stat": true,
+      "default": 0.5,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 20,
+          "ml": 100,
+          "label": "20% (20g/100ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Tranexamic Acid",
+      "route": "IV",
+      "basis": "dose",
+      "low": 10,
+      "high": 15,
+      "freq": 3,
+      "max_day": 3000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "10-15 mg/kg/dose slow IV (over 10 min) q8h; max 1 g/dose. Trauma: 15 mg/kg load then infusion.",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 100,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 50,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ondansetron",
+      "route": "IV",
+      "basis": "dose",
+      "low": 0.1,
+      "high": 0.15,
+      "freq": 3,
+      "max_day": 24,
+      "max_dose": 8,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "0.1-0.15 mg/kg/dose slow IV (max 8 mg), repeat q8h. Chemotherapy / post-operative nausea and vomiting.",
+      "flag": "",
+      "stat": false,
+      "default": 0.15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 2,
+          "ml": 1,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Paracetamol",
+      "route": "IV",
+      "basis": "dose",
+      "low": 7.5,
+      "high": 15,
+      "freq": 4,
+      "max_day": 4000,
+      "max_dose": 1000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Under 10 kg: 7.5 mg/kg q6h (max 30 mg/kg/day). 10-50 kg: 15 mg/kg q6h (max 60 mg/kg/day). Over 50 kg: 1 g q6h. Infuse over 15 min.",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 1000,
+          "ml": 100,
+          "label": "10mg/ml (1g/100ml)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ibuprofen (100 mg), pseudoephedrine (15 mg),Chlorpheniramine (1 mg)",
+      "route": "PO",
+      "flag": "",
+      "products": [
+        {
+          "brand": "Ibucold Plus",
+          "form": "Syrup",
+          "mg": 116.0,
+          "ml": 5.0,
+          "label": "Syrup",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        }
+      ],
+      "basis": "fixed",
+      "low": 5.0,
+      "high": 10.0,
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0.0,
+          "hi": 12.0,
+          "dose": -1.0,
+          "alts": [
+            "Saline Nasal Spray|Intranasal"
+          ]
+        },
+        {
+          "lo": 12.0,
+          "hi": 24.0,
+          "dose": -1.0,
+          "alts": [
+            "Saline Nasal Spray|Intranasal"
+          ]
+        },
+        {
+          "lo": 24.0,
+          "hi": 59.0,
+          "dose": 5.0
+        },
+        {
+          "lo": 59.0,
+          "hi": 144.0,
+          "dose": 10.0
+        }
+      ],
+      "freq": 3.0,
+      "default": null,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0.0,
+      "unit": "ml",
+      "stat": false,
+      "freq_text": "",
+      "max_conc": 0,
+      "infuse_ml": 0,
+      "infuse_min": 0,
+      "diluent": "NS",
+      "notes": ""
+    },
+    {
+      "generic": "Saline Nasal Spray",
+      "route": "Intranasal",
+      "flag": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Drops",
+          "mg": 9.0,
+          "ml": 1.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle"
+        }
+      ],
+      "basis": "fixed",
+      "low": 0.05,
+      "high": 0.1,
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0.0,
+          "hi": 6.0,
+          "dose": 0.05
+        },
+        {
+          "lo": 6.0,
+          "hi": 24.0,
+          "dose": 0.1
+        }
+      ],
+      "freq": 3.0,
+      "default": null,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0.0,
+      "unit": "ml",
+      "stat": false,
+      "freq_text": "",
+      "max_conc": 0,
+      "infuse_ml": 0,
+      "infuse_min": 0,
+      "diluent": "NS",
+      "notes": ""
+    },
+    {
+      "generic": "Albendazole",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 200,
+      "high": 400,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "WHO single-dose regimen for soil-transmitted helminths (Ascaris, hookworm, Trichuris): 400 mg once; 200 mg (half dose) for children 12-23 months. Not recommended under 12 months. Give with food. Regimens for other indications (e.g. strongyloidiasis, neurocysticercosis, hydatid) differ and are not calculated here.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "single dose",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 12,
+          "dose": -1.0,
+          "alts": []
+        },
+        {
+          "lo": 12,
+          "hi": 24,
+          "dose": 200
+        },
+        {
+          "lo": 24,
+          "hi": null,
+          "dose": 400
+        }
+      ]
+    },
+    {
+      "generic": "Mebendazole",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 500,
+      "high": 500,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 1,
+      "unit": "mg",
+      "notes": "WHO single-dose regimen for soil-transmitted helminths: 500 mg once, from 12 months of age. Not recommended under 12 months. Chew the tablet. A 3-day course (100 mg twice daily) is also used; it is not calculated here.",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "single dose",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 12,
+          "dose": -1.0,
+          "alts": []
+        },
+        {
+          "lo": 12,
+          "hi": null,
+          "dose": 500
+        }
+      ]
+    },
+    {
+      "generic": "Artesunate",
+      "route": "IV/IM",
+      "basis": "dose",
+      "low": 2.4,
+      "high": 3.0,
+      "freq": 1.0,
+      "max_day": 0.0,
+      "max_dose": 0.0,
+      "duration": 3.0,
+      "unit": "mg",
+      "notes": "Severe malaria (WHO): 2.4 mg/kg IV or IM at 0, 12 and 24 h, then once daily until the child can take oral treatment. Children under 20 kg: 3 mg/kg per dose (WHO / national guidance; CDC uses 2.4 mg/kg for all weights). Follow with a full course of an oral artemisinin combination. Dissolve the powder in 1 mL of 5% sodium bicarbonate, then dilute with 5 mL of 0.9% saline or 5% dextrose (about 10 mg/mL) for IV slow bolus, or with 2 mL (about 20 mg/mL) for IM; do not use water for injection. Monitor for delayed haemolysis after treatment.",
+      "flag": "Choose 3 mg/kg if weight is under 20 kg, 2.4 mg/kg if 20 kg or more. Reconstituted volume assumes 10 mg/mL (IV); use 20 mg/mL for IM.",
+      "stat": false,
+      "default": 2.4,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 60.0,
+          "ml": 6.0,
+          "label": "",
+          "powder": true,
+          "note": "",
+          "pack": "vial"
+        }
+      ],
+      "band_kind": "",
+      "bands": [],
+      "max_conc": 0.0,
+      "infuse_ml": 0.0,
+      "infuse_min": 0.0,
+      "diluent": "NS",
+      "load_low": 2.4,
+      "load_high": 3.0,
+      "load_default": 2.4,
+      "load_max": 0.0,
+      "maint_basis": "day"
+    },
+    {
+      "generic": "Quinine",
+      "route": "PO",
+      "basis": "dose",
+      "low": 10,
+      "high": 10,
+      "freq": 3,
+      "max_day": 1800,
+      "max_dose": 600,
+      "duration": 7,
+      "unit": "mg",
+      "notes": "10 mg salt/kg three times daily for 7 days. Second-line: used when an artemisinin combination is unavailable or unsuitable (for example infants under 5 kg). Dose is per quinine salt; sulfate, bisulfate and dihydrochloride differ in base content, so check the product. Take with food; may cause cinchonism and hypoglycaemia.",
+      "flag": "",
+      "stat": false,
+      "default": 10,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 300,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Benzathine Benzylpenicillin",
+      "route": "IM",
+      "basis": "dose",
+      "low": 25000,
+      "high": 50000,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 2400000,
+      "duration": 0,
+      "unit": "IU",
+      "notes": "Deep IM only, never IV. Usual doses are FIXED by weight: streptococcal pharyngitis, acute rheumatic fever and rheumatic fever secondary prophylaxis (repeat every 3-4 weeks) - under 30 kg 600,000 IU, 30 kg and over 1,200,000 IU (some guidelines use 27 kg). Per-kg dosing: syphilis / congenital syphilis 50,000 IU/kg single dose (max 2.4 million IU); for small children and infants prophylaxis is 25,000 IU/kg. Give the fixed dose where it applies and check the calculated figure.",
+      "flag": "Per-kg figure is approximate for pharyngitis / rheumatic fever prophylaxis, where WHO and MSF use fixed doses (600,000 IU under 30 kg; 1,200,000 IU at 30 kg and over). Check the diluent volume on the label.",
+      "stat": false,
+      "default": null,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 600000,
+          "ml": 4.2,
+          "label": "600,000 IU vial + 4 mL water",
+          "powder": true
+        },
+        {
+          "brand": "Generic",
+          "form": "Powder vial",
+          "mg": 1200000,
+          "ml": 4.8,
+          "label": "1.2 million IU vial",
+          "powder": true
+        }
+      ]
+    },
+    {
+      "generic": "Amikacin",
+      "route": "IV/IM",
+      "basis": "day",
+      "low": 15,
+      "high": 20,
+      "freq": 1,
+      "max_day": 1500,
+      "max_dose": 1500,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "15-20 mg/kg/day as a single daily dose (or 7.5 mg/kg every 12 h) for children 4 weeks to 12 years; max 1.5 g/day. Neonatal dosing is different (usually 15 mg/kg every 24-36 h by gestation). Reserve for resistant Gram-negative infection; monitor renal function and hearing; reduce or extend the interval in renal impairment. IV: dilute to 10 mg/mL or less and infuse over 30-60 min (1-2 h in infants).",
+      "flag": "",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 500,
+          "ml": 2,
+          "label": "250 mg/mL",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 100,
+          "ml": 2,
+          "label": "50 mg/mL",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Isoniazid",
+      "route": "PO",
+      "basis": "day",
+      "low": 7,
+      "high": 15,
+      "freq": 1,
+      "max_day": 300,
+      "max_dose": 300,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "WHO daily dosing for children: isoniazid 10 mg/kg (7-15), rifampicin 15 mg/kg (10-20), pyrazinamide 35 mg/kg (30-40), ethambutol 20 mg/kg (15-25). Most programmes use weight-band fixed-dose combination tablets (e.g. RHZ 75/50/150 mg) - follow your national TB guideline; this entry gives single-drug doses only. Isoniazid: max 300 mg/day. Give pyridoxine if malnourished or HIV-positive. Duration depends on the regimen (usually 6 months).",
+      "flag": "Doses for TB meningitis and drug-resistant TB differ. Treat under a TB programme.",
+      "stat": false,
+      "default": 10,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 300,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Syrup",
+          "mg": 50,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Rifampicin",
+      "route": "PO",
+      "basis": "day",
+      "low": 10,
+      "high": 20,
+      "freq": 1,
+      "max_day": 600,
+      "max_dose": 600,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "WHO daily dosing for children: isoniazid 10 mg/kg (7-15), rifampicin 15 mg/kg (10-20), pyrazinamide 35 mg/kg (30-40), ethambutol 20 mg/kg (15-25). Most programmes use weight-band fixed-dose combination tablets (e.g. RHZ 75/50/150 mg) - follow your national TB guideline; this entry gives single-drug doses only. Rifampicin: max 600 mg/day. Give on an empty stomach. Turns urine, tears and sweat orange. Interacts with many drugs (including antiretrovirals).",
+      "flag": "Doses for TB meningitis and drug-resistant TB differ. Treat under a TB programme.",
+      "stat": false,
+      "default": 15,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 150,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 300,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100,
+          "ml": 5,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Pyrazinamide",
+      "route": "PO",
+      "basis": "day",
+      "low": 30,
+      "high": 40,
+      "freq": 1,
+      "max_day": 2000,
+      "max_dose": 2000,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "WHO daily dosing for children: isoniazid 10 mg/kg (7-15), rifampicin 15 mg/kg (10-20), pyrazinamide 35 mg/kg (30-40), ethambutol 20 mg/kg (15-25). Most programmes use weight-band fixed-dose combination tablets (e.g. RHZ 75/50/150 mg) - follow your national TB guideline; this entry gives single-drug doses only. Pyrazinamide: intensive phase only (first 2 months). Cap taken as the usual adult maximum of 2 g/day.",
+      "flag": "Doses for TB meningitis and drug-resistant TB differ. Treat under a TB programme.",
+      "stat": false,
+      "default": 35,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 500,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Ethambutol",
+      "route": "PO",
+      "basis": "day",
+      "low": 15,
+      "high": 25,
+      "freq": 1,
+      "max_day": 1600,
+      "max_dose": 1600,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "WHO daily dosing for children: isoniazid 10 mg/kg (7-15), rifampicin 15 mg/kg (10-20), pyrazinamide 35 mg/kg (30-40), ethambutol 20 mg/kg (15-25). Most programmes use weight-band fixed-dose combination tablets (e.g. RHZ 75/50/150 mg) - follow your national TB guideline; this entry gives single-drug doses only. Ethambutol: intensive phase only (first 2 months). Check visual acuity where the child can cooperate. Cap taken as the usual adult maximum of 1.6 g/day.",
+      "flag": "Doses for TB meningitis and drug-resistant TB differ. Treat under a TB programme.",
+      "stat": false,
+      "default": 20,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 125,
+          "ml": 5,
+          "label": "25 mg/mL",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Nystatin",
+      "route": "PO",
+      "basis": "fixed",
+      "low": 100000,
+      "high": 100000,
+      "freq": 4,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 7,
+      "unit": "IU",
+      "notes": "Oral candidiasis (thrush): 100,000 IU (1 mL) four times daily after feeds or food, dropped into the mouth and held there as long as possible. Treat for 7 days and for at least 48 h after lesions clear. Severe infection may need higher doses (up to 200,000-500,000 IU four times daily in some references). Not absorbed; not for systemic infection (use fluconazole).",
+      "flag": "",
+      "stat": false,
+      "default": null,
+      "freq_text": "",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Suspension",
+          "mg": 100000,
+          "ml": 1,
+          "label": "100,000 IU/mL",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": null,
+          "dose": 100000
+        }
+      ]
+    },
+    {
+      "generic": "Salbutamol",
+      "route": "Nebulised",
+      "basis": "fixed",
+      "low": 2.5,
+      "high": 5,
+      "freq": 3,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Acute asthma (BTS/SIGN, oxygen-driven where possible): 2.5 mg under 5 years, 5 mg from 5 years; repeat every 20-30 min in severe attacks, adding nebulised ipratropium if the response is poor. Hypokalaemia and tachycardia can occur with repeated doses.",
+      "flag": "Nebules assumed (2.5 mg/2.5 mL, 5 mg/2.5 mL). A 5 mg/mL bottle must be diluted with saline - check the concentration.",
+      "stat": false,
+      "default": null,
+      "freq_text": "q20min x3",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 2.5,
+          "ml": 2.5,
+          "label": "2.5 mg / 2.5 mL nebule",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 5,
+          "ml": 2.5,
+          "label": "5 mg / 2.5 mL nebule",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 60,
+          "dose": 2.5
+        },
+        {
+          "lo": 60,
+          "hi": null,
+          "dose": 5
+        }
+      ]
+    },
+    {
+      "generic": "Ipratropium Bromide",
+      "route": "Nebulised",
+      "basis": "fixed",
+      "low": 125,
+      "high": 500,
+      "freq": 3,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "mcg",
+      "notes": "Add to nebulised salbutamol in acute severe or poorly responsive asthma (BTS/SIGN; Oxford paediatric guidance): 125 mcg for 1-12 months, 250 mcg for 12 months to 12 years, 500 mcg from 12 years. BTS/SIGN allows 250 mcg mixed with each salbutamol dose every 20-30 min for the first 1-2 h; some local protocols limit repeats to every 4 h. Stop once the child is improving.",
+      "flag": "Strength assumed 250 mcg/mL (unit-dose vial). Check the product label.",
+      "stat": false,
+      "default": null,
+      "freq_text": "q20-30min x3",
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 250,
+          "ml": 1,
+          "label": "250 mcg/mL unit dose",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Solution",
+          "mg": 500,
+          "ml": 2,
+          "label": "500 mcg / 2 mL unit dose",
+          "powder": false
+        }
+      ],
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0,
+          "hi": 12,
+          "dose": 125
+        },
+        {
+          "lo": 12,
+          "hi": 144,
+          "dose": 250
+        },
+        {
+          "lo": 144,
+          "hi": null,
+          "dose": 500
+        }
+      ]
+    },
+    {
+      "generic": "Dextrose 10%",
+      "route": "IV",
+      "basis": "dose",
+      "low": 2,
+      "high": 5,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0,
+      "unit": "ml",
+      "notes": "Hypoglycaemia (WHO Pocket Book): 5 mL/kg of 10% glucose as a rapid IV bolus in a child; 2 mL/kg slow IV in a neonate or young infant. Recheck blood glucose after 30 min and repeat if still low. Then give a feed (or NG milk / sugar solution) as soon as possible. If only 50% glucose is available, dilute 1 part in 4 parts sterile water to make about 10%.",
+      "flag": "",
+      "stat": true,
+      "default": 5,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Infusion",
+          "mg": 1,
+          "ml": 1,
+          "label": "10% dextrose (100 mg/mL)",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Phytomenadione (Vitamin K1)",
+      "route": "IM",
+      "basis": "dose",
+      "low": 0.4,
+      "high": 0.4,
+      "freq": 1,
+      "max_day": 0,
+      "max_dose": 1,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "Newborn prophylaxis (WHO Pocket Book): 1 mg IM once at birth for term babies; preterm babies 0.4 mg/kg IM (max 1 mg). Use the 1 mg/mL (or 1 mg/0.5 mL) ampoule; do not use the 10 mg/mL ampoule for neonates. The calculator caps the dose at 1 mg.",
+      "flag": "",
+      "stat": false,
+      "default": 0.4,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Injection",
+          "mg": 1,
+          "ml": 1,
+          "label": "1 mg/mL",
+          "powder": false
+        }
+      ]
+    },
+    {
+      "generic": "Omeprazole",
+      "route": "PO",
+      "basis": "dose",
+      "low": 0.7,
+      "high": 3,
+      "freq": 1,
+      "max_day": 40,
+      "max_dose": 40,
+      "duration": 0,
+      "unit": "mg",
+      "notes": "BNFC: 0.7-3 mg/kg once daily for reflux oesophagitis / GORD (max 20 mg under 20 kg, 40 mg at 20 kg and over). Fixed alternative for 1-11 years: 10 mg once daily for 10-19 kg, 20 mg once daily from 20 kg (increase if needed). Start at the low end and review after 4-8 weeks; long-term use needs a clear indication.",
+      "flag": "",
+      "stat": false,
+      "default": 1,
+      "products": [
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 20,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 40,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        },
+        {
+          "brand": "Generic",
+          "form": "Capsule",
+          "mg": 10,
+          "ml": 0,
+          "label": "",
+          "powder": false
+        }
+      ]
+    }
+  ]
+}

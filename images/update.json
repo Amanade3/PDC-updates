@@ -1,0 +1,10 @@
+{
+  "meds_sha256": "0058050f44af7b2765b9a698a42938297b44e5132fed2ddc894fca72ed58060b",
+  "meds_url": "https://raw.githubusercontent.com/Amanade3/PDC-updates/main/meds.json",
+  "meds_notes": "New Drugs Addeed",
+  "images": {
+    "Azithromycin_PO_Ziromin.png": "4c3f959095daa3b00fa9b452d1c46f1e2f66a1123da55765c42bce76e9412ed9"
+  },
+  "images_url": "https://raw.githubusercontent.com/Amanade3/PDC-updates/main/images/",
+  "meds_version": 1
+}
