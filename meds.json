@@ -156,6 +156,17 @@
           "ml": 0,
           "label": "",
           "powder": false
+        },
+        {
+          "brand": "Largopen",
+          "form": "Suspension",
+          "mg": 125.0,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Amoxicillin_PO_Largopen.png"
         }
       ]
     },
@@ -250,7 +261,8 @@
           "label": "156mg/5ml",
           "powder": false,
           "note": "",
-          "pack": "bottle"
+          "pack": "bottle",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -260,7 +272,8 @@
           "label": "228mg/5ml",
           "powder": false,
           "note": "",
-          "pack": "bottle"
+          "pack": "bottle",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -270,7 +283,8 @@
           "label": "312mg/5ml",
           "powder": false,
           "note": "",
-          "pack": "bottle"
+          "pack": "bottle",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -280,7 +294,8 @@
           "label": "457mg/5ml",
           "powder": false,
           "note": "",
-          "pack": "bottle"
+          "pack": "bottle",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -290,7 +305,8 @@
           "label": "375mg (amox 250)",
           "powder": false,
           "note": "",
-          "pack": "tablet"
+          "pack": "tablet",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -300,7 +316,8 @@
           "label": "625mg (amox 500)",
           "powder": false,
           "note": "",
-          "pack": "tablet"
+          "pack": "tablet",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         },
         {
           "brand": "Klamoks",
@@ -310,7 +327,8 @@
           "label": "1000mg (amox 875)",
           "powder": false,
           "note": "",
-          "pack": "tablet"
+          "pack": "tablet",
+          "image": "Amoxicillin_Clavulanate_PO_Klamoks.png"
         }
       ]
     },
@@ -524,6 +542,61 @@
           "ml": 0,
           "label": "",
           "powder": false
+        },
+        {
+          "brand": "Cefix",
+          "form": "Suspension",
+          "mg": 100.0,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Cefixime_PO_Cefix.png"
+        },
+        {
+          "brand": "cefix",
+          "form": "Suspension",
+          "mg": 200,
+          "ml": 5,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Cefixime_PO_Cefix.png"
+        },
+        {
+          "brand": "cefix",
+          "form": "Dispersible tablet",
+          "mg": 100,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "tablet",
+          "image": "Cefixime_PO_Cefix.png"
+        },
+        {
+          "brand": "cefix",
+          "form": "Tablet",
+          "mg": 200,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "tablet",
+          "image": "Cefixime_PO_Cefix.png"
+        },
+        {
+          "brand": "cefix",
+          "form": "Tablet",
+          "mg": 400,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "tablet",
+          "image": "Cefixime_PO_Cefix.png"
         }
       ]
     },
@@ -1376,6 +1449,50 @@
           "ml": 20.0,
           "label": "",
           "powder": true
+        },
+        {
+          "brand": "Travilan",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true,
+          "note": "",
+          "pack": "vial",
+          "image": "Ceftriaxone_IV_IM_Travilan.png"
+        },
+        {
+          "brand": "Travilan",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true,
+          "note": "",
+          "pack": "vial",
+          "image": "Ceftriaxone_IV_IM_Travilan.png"
+        },
+        {
+          "brand": "Triaxone",
+          "form": "Powder vial",
+          "mg": 500,
+          "ml": 5.0,
+          "label": "",
+          "powder": true,
+          "note": "",
+          "pack": "vial",
+          "image": "Ceftriaxone_IV_IM_Triaxone.png"
+        },
+        {
+          "brand": "Triaxone",
+          "form": "Powder vial",
+          "mg": 1000,
+          "ml": 10.0,
+          "label": "",
+          "powder": true,
+          "note": "",
+          "pack": "vial",
+          "image": "Ceftriaxone_IV_IM_Triaxone.png"
         }
       ]
     },
@@ -2976,6 +3093,28 @@
           "ml": 0,
           "label": "",
           "powder": false
+        },
+        {
+          "brand": "Finallerg",
+          "form": "Solution",
+          "mg": 1.0,
+          "ml": 1.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Cetirizine_PO_Finallerg.png"
+        },
+        {
+          "brand": "Finallerg",
+          "form": "Tablet",
+          "mg": 5,
+          "ml": 0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "tablet",
+          "image": "Cetirizine_PO_Finallerg.png"
         }
       ]
     },
@@ -4829,6 +4968,118 @@
           "powder": false
         }
       ]
+    },
+    {
+      "generic": "Ambroxol Hcl",
+      "route": "PO",
+      "flag": "",
+      "products": [
+        {
+          "brand": "Sekrol",
+          "form": "Syrup",
+          "mg": 15.0,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Ambroxol_Hcl_PO_Sekrol.png"
+        }
+      ],
+      "basis": "fixed",
+      "low": 2.5,
+      "high": 7.5,
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0.0,
+          "hi": 24.0,
+          "dose": 7.5
+        },
+        {
+          "lo": 24.0,
+          "hi": 60.0,
+          "dose": 2.5
+        },
+        {
+          "lo": 60.0,
+          "hi": 144.0,
+          "dose": 5.0
+        }
+      ],
+      "freq": 2.0,
+      "default": null,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0.0,
+      "unit": "mg",
+      "stat": false,
+      "freq_text": "BID",
+      "max_conc": 0,
+      "infuse_ml": 0,
+      "infuse_min": 0,
+      "diluent": "NS",
+      "notes": "Helps with Acute/Chronic Bronchitis, Asthmatic, Bronchiectasia,"
+    },
+    {
+      "generic": "Butamirate citrate",
+      "route": "PO",
+      "flag": "",
+      "products": [
+        {
+          "brand": "Butagan",
+          "form": "Syrup",
+          "mg": 7.5,
+          "ml": 5.0,
+          "label": "",
+          "powder": false,
+          "note": "",
+          "pack": "bottle",
+          "image": "Butamirate_citrate_PO_Butagan.png"
+        }
+      ],
+      "basis": "fixed",
+      "low": 7.5,
+      "high": 22.5,
+      "band_kind": "age",
+      "bands": [
+        {
+          "lo": 0.0,
+          "hi": 48.0,
+          "dose": -1.0,
+          "alts": [
+            "Ambroxol Hcl|PO"
+          ]
+        },
+        {
+          "lo": 48.0,
+          "hi": 60.0,
+          "dose": 7.5
+        },
+        {
+          "lo": 60.0,
+          "hi": 144.0,
+          "dose": 15.0
+        },
+        {
+          "lo": 144.0,
+          "hi": null,
+          "dose": 22.5
+        }
+      ],
+      "freq": 3.0,
+      "default": null,
+      "max_day": 0,
+      "max_dose": 0,
+      "duration": 0.0,
+      "unit": "mg",
+      "stat": false,
+      "freq_text": "TID",
+      "max_conc": 0,
+      "infuse_ml": 0,
+      "infuse_min": 0,
+      "diluent": "NS",
+      "notes": ""
     }
   ]
 }

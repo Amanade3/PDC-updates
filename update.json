@@ -1,10 +1,18 @@
 {
-  "meds_sha256": "0058050f44af7b2765b9a698a42938297b44e5132fed2ddc894fca72ed58060b",
+  "meds_sha256": "04a1db78e23b972c0e9b198ec13b49673558caa136b0f41e71f8f66a719eaf7e",
   "meds_url": "https://raw.githubusercontent.com/Amanade3/PDC-updates/main/meds.json",
-  "meds_notes": "New Drugs Addeed",
+  "meds_notes": "New Drugs Added.",
   "images": {
-    "Azithromycin_PO_Ziromin.png": "4c3f959095daa3b00fa9b452d1c46f1e2f66a1123da55765c42bce76e9412ed9"
+    "Ambroxol_Hcl_PO_Sekrol.png": "ccb0adecf1431e8f37d6aa1739e146ab50d2029742f5fbd429797276a1081848",
+    "Amoxicillin_Clavulanate_PO_Klamoks.png": "7928fe3137401a9c8d6c881ad282c2a9b826066af16d4df772689af1de3591db",
+    "Amoxicillin_PO_Largopen.png": "a2cec67e4404831dfbf6e16c76b92e573b63b11d95b874ee1e20fd0713716b1b",
+    "Azithromycin_PO_Ziromin.png": "4c3f959095daa3b00fa9b452d1c46f1e2f66a1123da55765c42bce76e9412ed9",
+    "Butamirate_citrate_PO_Butagan.png": "812968bdba07d4c8d64fd2712842cdf8bf1824f22ca65421c81766de803b6817",
+    "Cefixime_PO_Cefix.png": "21320ea23a3e2498ab8bc65b793642270cfa5cc09602e8b67548a4bcf9b3356d",
+    "Ceftriaxone_IV_IM_Travilan.png": "f9008418b29cb2d644616096afdadab62bcb80e7de500e082bff139a0516da33",
+    "Ceftriaxone_IV_IM_Triaxone.png": "201221b3e1aaa792afc2ec8c53e2188d101ec7e9bd7655bfc85eb634c3693827",
+    "Cetirizine_PO_Finallerg.png": "fea500dfa4ea13b14b261d5ae9fdaa3f83e99c6726f25f6a2a901bb8e32c192f"
   },
   "images_url": "https://raw.githubusercontent.com/Amanade3/PDC-updates/main/images/",
-  "meds_version": 1
+  "meds_version": 2
 }
